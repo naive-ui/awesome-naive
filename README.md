@@ -77,6 +77,7 @@ Please see [CONTRIBUTING.md](https://github.com/naive-ui/awesome-naive/blob/main
 - [naive-ui-components](https://ashuicoder.github.io/naive-ui-components) - Practical components wrapped based on naive-ui, including forms, tables, uploads, etc.
 - [pro-naive-ui](https://naive-ui.pro-components.cn) - Based on Naive UI, it is suitable for middle and background projects, hoping to let you leave work early and spend more time with your family.
 - [playground](https://play.pro-components.cn) - Pro Naive UI playground, also for Naive UI.
+- [AdaptTable](https://github.com/orwa-mahmoud/adapttable) - Data table built on Naive UI components, with grouping, pivot, virtualization, editing and export.
 
 ### Related To NaiveUI
 

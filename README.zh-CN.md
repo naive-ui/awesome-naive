@@ -74,6 +74,7 @@
 - [naive-ui-components](https://ashuicoder.github.io/naive-ui-components) - 基于 naive-ui 封装的实用组件，包括表单、表格、上传等
 - [pro-naive-ui](https://naive-ui.pro-components.cn) - 基于 Naive UI 二次封装，适用于中后台项目，希望让你早点下班，多点时间陪伴家人
 - [playground](https://play.pro-components.cn) - Pro Naive UI 的演练场，也适用于 Naive UI
+- [AdaptTable](https://github.com/orwa-mahmoud/adapttable) - 基于 Naive UI 组件构建的数据表格，支持分组、透视、虚拟滚动、编辑和导出
 
 ### NaiveUI 相关库
 
